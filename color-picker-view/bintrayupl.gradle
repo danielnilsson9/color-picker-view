@@ -1,5 +1,4 @@
 apply plugin: 'com.github.dcendents.android-maven'
-apply plugin: 'com.jfrog.bintray'
 
 version = libraryVersion
 group = publishedGroupId                // Maven Group ID for the artifact

@@ -1,6 +1,5 @@
 package com.github.danielnilsson9.colorpickerview.demo;
 
-
 import android.app.AlertDialog;
 import android.content.Context;
 import android.content.DialogInterface;
@@ -15,14 +14,12 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.Toast;
 
-
 public class AboutDialog extends AlertDialog {
 
 	private ImageView			mIconView;
 	private TextView			mAppNameText;
 	private TextView			mAboutText;
 	private TextView			mVersionText;
-	
 	
 	public AboutDialog(Context context) {
 		super(context);
@@ -40,8 +37,6 @@ public class AboutDialog extends AlertDialog {
 		loadAbout();
 		
 		setTitle("About");
-		
-		
 		
 		mIconView.setOnClickListener(new View.OnClickListener() {
 			
@@ -70,8 +65,6 @@ public class AboutDialog extends AlertDialog {
 				
 			}
 		});
-		
-		
 		
 		setButton(DialogInterface.BUTTON_POSITIVE, getContext().getString(android.R.string.ok), new DialogInterface.OnClickListener() {
 	

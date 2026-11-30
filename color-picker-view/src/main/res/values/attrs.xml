@@ -1,11 +1,10 @@
-<resources>
-
+<resources xmlns:tools="http://schemas.android.com/tools">
     
     <declare-styleable name="colorpickerview__ColorPickerView">
-        <attr name="alphaChannelVisible" format="boolean|reference"/>
-        <attr name="alphaChannelText" format="string|reference" />
-        <attr name="sliderColor" format="color|reference" />
-       	<attr name="borderColor" format="color|reference" />
+        <attr name="alphaChannelVisible" format="boolean|reference" tools:ignore="ResourceName" />
+        <attr name="alphaChannelText" format="string|reference" tools:ignore="ResourceName" />
+        <attr name="sliderColor" format="color|reference" tools:ignore="ResourceName" />
+       	<attr name="borderColor" format="color|reference" tools:ignore="ResourceName" />
     </declare-styleable>
    
 </resources>

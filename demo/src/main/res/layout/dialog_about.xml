@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent" >
 
@@ -14,7 +15,9 @@
             android:layout_height="wrap_content"
             android:layout_alignParentTop="true"
             android:layout_centerHorizontal="true"
-            android:src="@drawable/ic_launcher" />
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_launcher"
+            tools:targetApi="16" />
 
         <TextView
             android:id="@android:id/title"
@@ -25,7 +28,7 @@
             android:layout_marginTop="5dp"
             android:text="@string/app_name"
             android:textColor="?android:textColorPrimary"
-            android:textSize="22dp"
+            android:textSize="22sp"
             android:textStyle="bold" />
 
         <TextView
@@ -35,7 +38,7 @@
             android:layout_below="@android:id/title"
             android:layout_centerHorizontal="true"
             android:textColor="?android:textColorPrimary"
-            android:textSize="15dp" />
+            android:textSize="15sp" />
 
         <TextView
             android:id="@android:id/text2"

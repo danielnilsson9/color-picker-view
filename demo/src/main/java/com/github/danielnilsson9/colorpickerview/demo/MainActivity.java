@@ -14,7 +14,6 @@ import android.view.MenuItem;
 import android.widget.Toast;
 
 public class MainActivity extends Activity implements ColorPickerDialogListener {
-	
 
 	// Give your color picker dialog unique IDs if you 
 	// have multiple dialog. This will make it possible 
@@ -22,8 +21,7 @@ public class MainActivity extends Activity implements ColorPickerDialogListener 
 	// get a result back in your ColorPickerDialogListener.
 	private static final int DIALOG_ID = 0;
 	private static final int PREFERENCE_DIALOG_ID = 1;
-	
-	
+
 	private ExamplePreferenceFragment mPreferenceFragment;
 	
 	@Override
@@ -35,12 +33,10 @@ public class MainActivity extends Activity implements ColorPickerDialogListener 
 				.replace(android.R.id.content, new ExamplePreferenceFragment())
 				.commit();
 
-		
 		mPreferenceFragment = new ExamplePreferenceFragment();
 		getFragmentManager().beginTransaction()
 				.replace(android.R.id.content, mPreferenceFragment).commit();		
 	}   
-	
 
 	@Override
 	public boolean onCreateOptionsMenu(Menu menu) {
@@ -59,8 +55,7 @@ public class MainActivity extends Activity implements ColorPickerDialogListener 
 			new AboutDialog(this).show();
 			return true;
 		}
-		
-		
+
 		return super.onOptionsItemSelected(item);
 	}
 	
@@ -76,8 +71,7 @@ public class MainActivity extends Activity implements ColorPickerDialogListener 
 		f.show(getFragmentManager(), "d");
 
 	}
-	
-	
+
 	@Override
 	public void onColorSelected(int dialogId, int color) {
 		switch(dialogId) {
@@ -97,8 +91,6 @@ public class MainActivity extends Activity implements ColorPickerDialogListener 
 			Toast.makeText(MainActivity.this, "Selected Color: " + colorToHexString(color), Toast.LENGTH_SHORT).show();
 			break;
 		}
-		
-		
 	}
 
 	@Override
@@ -117,15 +109,12 @@ public class MainActivity extends Activity implements ColorPickerDialogListener 
 		}
 	}
 
-	
-
 	private static String colorToHexString(int color) {
 		return String.format("#%06X", 0xFFFFFFFF & color);
 	}
 	
 	public static class ExamplePreferenceFragment extends PreferenceFragment implements 
 		ColorPickerDialogListener {
-		
 
 		@Override
 		public void onCreate(Bundle savedInstanceState) {
@@ -181,8 +170,6 @@ public class MainActivity extends Activity implements ColorPickerDialogListener 
 		public void onDialogDismissed(int dialogId) {
 			// Nothing to do.
 		}
-		
 	}
-	
 }
  
