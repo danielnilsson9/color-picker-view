@@ -42,13 +42,11 @@ public class ColorPickerActivity extends Activity implements OnColorChangedListe
 		
 		mOkButton = (Button) findViewById(R.id.okButton);
 		mCancelButton = (Button) findViewById(R.id.cancelButton);
-		
-		
+
 		((LinearLayout) mOldColorPanelView.getParent()).setPadding(
 				mColorPickerView.getPaddingLeft(), 0, 
 				mColorPickerView.getPaddingRight(), 0);
-		
-		
+
 		mColorPickerView.setOnColorChangedListener(this);
 		mColorPickerView.setColor(initialColor, true);
 		mOldColorPanelView.setColor(initialColor);
@@ -78,8 +76,5 @@ public class ColorPickerActivity extends Activity implements OnColorChangedListe
 			finish();
 			break;
 		}
-		
 	}
-	
-	
 }

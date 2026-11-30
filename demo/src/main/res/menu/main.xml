@@ -4,7 +4,7 @@
     <item
         android:id="@+id/menu_color_picker_dialog"
         android:icon="@drawable/ic_menu_color_palette"
-        android:showAsAction="always"
+        android:showAsAction="ifRoom"
         android:title="Color Picker Dialog"/>
     <item
         android:id="@+id/menu_about"

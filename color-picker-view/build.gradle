@@ -1,23 +1,26 @@
 apply plugin: 'com.android.library'
-apply plugin: 'com.jfrog.bintray'
 
 android {
-    compileSdkVersion 22
-    buildToolsVersion "23.0.0"
+    //noinspection GradleDependency
+    compileSdkVersion 33
     resourcePrefix "colorpickerview__"
 
     defaultConfig {
-        minSdkVersion 15
-        targetSdkVersion 22
-        versionCode 4
-        versionName "1.4.0"
+        minSdkVersion 19
+        //noinspection OldTargetApi
+        targetSdkVersion 33
     }
     buildTypes {
     }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    namespace 'com.github.danielnilsson9.colorpickerview'
 }
 
 dependencies {
-    compile fileTree(dir: 'libs', include: ['*.jar'])
+    api fileTree(dir: 'libs', include: ['*.jar'])
 }
 
 ext {
@@ -33,7 +36,7 @@ ext {
     siteUrl = 'https://github.com/danielnilsson9/color-picker-view'
     gitUrl = 'https://github.com/danielnilsson9/color-picker-view.git'
 
-    libraryVersion = '1.4.0'
+    libraryVersion = '1.5.0'
 
     developerId = 'danielnilsson9'
     developerName = 'Daniel Nilsson'
@@ -43,5 +46,3 @@ ext {
     licenseUrl = 'http://www.apache.org/licenses/LICENSE-2.0.txt'
     allLicenses = ["Apache-2.0"]
 }
-
-apply from: 'bintrayupl.gradle'
